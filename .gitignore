@@ -1,4 +1,13 @@
-d-----    config
-d-----    src
--a----    .gitignore
--a----    README.md
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor settings
+.vscode/
+
+# Secret keys (for the AI agent later)
+.env
