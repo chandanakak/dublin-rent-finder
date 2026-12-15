@@ -11,3 +11,6 @@ venv/
 
 # Secret keys (for the AI agent later)
 .env
+
+# Raw data files (too big for GitHub, download from data.cso.ie)
+data/*.csv
