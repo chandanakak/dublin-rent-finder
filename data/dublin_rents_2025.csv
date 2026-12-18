@@ -1,0 +1,564 @@
+Location,Bedrooms,Rent
+"Balbriggan, Dublin",All bedrooms,1703.24
+"Blackrock, Dublin",All bedrooms,2633.1
+"Booterstown, Dublin",All bedrooms,2648.43
+"Dalkey, Dublin",All bedrooms,2885.57
+"Donabate, Dublin",All bedrooms,1952.7
+"Dun Laoghaire, Dublin",All bedrooms,2226.36
+"Glenageary, Dublin",All bedrooms,2771.72
+"Howth, Dublin",All bedrooms,2391.74
+"Killiney, Dublin",All bedrooms,2625.23
+"Kinsealy, Dublin",All bedrooms,2203.04
+"Lucan, Dublin",All bedrooms,2160.21
+"Lusk, Dublin",All bedrooms,1981.26
+"Malahide, Dublin",All bedrooms,2385.97
+"Monkstown, Dublin",All bedrooms,2200.73
+"Mount Merrion, Dublin",All bedrooms,3757.39
+"Portmarnock, Dublin",All bedrooms,2373.32
+"Rathcoole, Dublin",All bedrooms,1880.85
+"Rush, Dublin",All bedrooms,1867.64
+"Saggart, Dublin",All bedrooms,2065.84
+"Sandycove, Dublin",All bedrooms,2708.5
+"Shankill, Dublin",All bedrooms,2053.71
+"Skerries, Dublin",All bedrooms,1974.58
+"Stillorgan, Dublin",All bedrooms,2406.22
+"Swords, Dublin",All bedrooms,1946.02
+"I.F.S.C., Dublin 1",All bedrooms,2136.26
+"Parnell Street, Dublin 1",All bedrooms,1959.6
+"Spencer Dock, Dublin 1",All bedrooms,2375.19
+"Summerhill, Dublin 1",All bedrooms,1789.98
+"Charlemont Street, Dublin 2",All bedrooms,2226.44
+"Pearse Street, Dublin 2",All bedrooms,1959.33
+"Tara Street, Dublin 2",All bedrooms,2805.09
+"Temple Bar, Dublin 2",All bedrooms,2164.85
+"Townsend Street, Dublin 2",All bedrooms,2075.89
+"Clonliffe, Dublin 3",All bedrooms,1638.15
+"Clontarf, Dublin 3",All bedrooms,2083.77
+"Drumcondra, Dublin 3",All bedrooms,1843.32
+"East Wall, Dublin 3",All bedrooms,2072.17
+"Fairview, Dublin 3",All bedrooms,1861.48
+"North Strand, Dublin 3",All bedrooms,1830.21
+"Ballsbridge, Dublin 4",All bedrooms,2569.89
+"Donnybrook, Dublin 4",All bedrooms,2588.49
+"Irishtown, Dublin 4",All bedrooms,2212.84
+"Merrion, Dublin 4",All bedrooms,2357.3
+"Pembroke, Dublin 4",All bedrooms,2589.74
+"Ringsend, Dublin 4",All bedrooms,2300.67
+"Sandymount, Dublin 4",All bedrooms,2634.98
+"Artane, Dublin 5",All bedrooms,2226.89
+"Killester, Dublin 5",All bedrooms,2434.12
+"Raheny, Dublin 5",All bedrooms,2184.99
+"Harolds Cross, Dublin 6",All bedrooms,2133.33
+"Milltown, Dublin 6",All bedrooms,2322.26
+"Ranelagh, Dublin 6",All bedrooms,2092.65
+"Rathgar, Dublin 6",All bedrooms,1779.45
+"Rathmines, Dublin 6",All bedrooms,1650.89
+"Templeogue, Dublin 6W",All bedrooms,2528.24
+"Terenure, Dublin 6W",All bedrooms,2119.38
+"Arbour Hill, Dublin 7",All bedrooms,2159.56
+"Cabra, Dublin 7",All bedrooms,1606.22
+"North Circular Road, Dublin 7",All bedrooms,1893.65
+"Smithfield, Dublin 7",All bedrooms,2099.92
+"Stoneybatter, Dublin 7",All bedrooms,1868.0
+"Christchurch, Dublin 8",All bedrooms,1753.82
+"Cork Street, Dublin 8",All bedrooms,1885.47
+"Inchicore, Dublin 8",All bedrooms,1984.27
+"Islandbridge, Dublin 8",All bedrooms,2094.31
+"Kilmainham, Dublin 8",All bedrooms,1925.64
+"Portobello, Dublin 8",All bedrooms,1876.18
+"Rialto, Dublin 8",All bedrooms,1782.66
+"South Circular Road, Dublin 8",All bedrooms,1842.9
+"Ballymun, Dublin 9",All bedrooms,1839.78
+"Beaumont, Dublin 9",All bedrooms,2183.83
+"Glasnevin, Dublin 9",All bedrooms,1999.14
+"Santry, Dublin 9",All bedrooms,2113.26
+"Whitehall, Dublin 9",All bedrooms,1933.09
+"Ballyfermot, Dublin 10",All bedrooms,1928.4
+"Cherry Orchard, Dublin 10",All bedrooms,1676.21
+"Finglas, Dublin 11",All bedrooms,1934.04
+"Crumlin, Dublin 12",All bedrooms,2063.23
+"Drimnagh, Dublin 12",All bedrooms,2089.69
+"Kimmage, Dublin 12",All bedrooms,1909.4
+"Walkinstown, Dublin 12",All bedrooms,2302.6
+"Baldoyle, Dublin 13",All bedrooms,2114.21
+"Balgriffin, Dublin 13",All bedrooms,1919.39
+"Clongriffin, Dublin 13",All bedrooms,1949.25
+"Sutton, Dublin 13",All bedrooms,2461.6
+"Churchtown, Dublin 14",All bedrooms,2573.47
+"Clonskeagh, Dublin 14",All bedrooms,2623.99
+"Goatstown, Dublin 14",All bedrooms,3210.33
+"Ashtown, Dublin 15",All bedrooms,2021.02
+"Blanchardstown, Dublin 15",All bedrooms,1960.02
+"Castleknock, Dublin 15",All bedrooms,2169.19
+"Clonee, Dublin 15",All bedrooms,1985.81
+"Clonsilla, Dublin 15",All bedrooms,2063.36
+"Mulhuddart, Dublin 15",All bedrooms,1800.59
+"Ongar, Dublin 15",All bedrooms,1876.96
+"Porterstown, Dublin 15",All bedrooms,1820.21
+"Royal Canal Park, Dublin 15",All bedrooms,1976.09
+"Ballinteer, Dublin 16",All bedrooms,2265.88
+"Dundrum, Dublin 16",All bedrooms,2336.13
+"Knocklyon, Dublin 16",All bedrooms,2228.24
+"Rathfarnham, Dublin 16",All bedrooms,2243.92
+"Malahide Road, Dublin 17",All bedrooms,1828.44
+"Cabinteely, Dublin 18",All bedrooms,2323.99
+"Carrickmines, Dublin 18",All bedrooms,2288.27
+"Foxrock, Dublin 18",All bedrooms,3448.41
+"Leopardstown, Dublin 18",All bedrooms,2176.69
+"Sandyford, Dublin 18",All bedrooms,2309.65
+"Stepaside, Dublin 18",All bedrooms,2006.39
+"Chapelizod, Dublin 20",All bedrooms,1880.73
+"Palmerstown, Dublin 20",All bedrooms,2070.51
+"Clondalkin, Dublin 22",All bedrooms,1862.35
+"Ballycullen, Dublin 24",All bedrooms,2095.04
+"Citywest, Dublin 24",All bedrooms,2126.92
+"Firhouse, Dublin 24",All bedrooms,2149.25
+"Tallaght, Dublin 24",All bedrooms,1815.58
+"Balbriggan, Dublin",One bed,1245.17
+"Blackrock, Dublin",One bed,2188.22
+"Dalkey, Dublin",One bed,2283.65
+"Dun Laoghaire, Dublin",One bed,1705.13
+"Howth, Dublin",One bed,1996.61
+"Killiney, Dublin",One bed,2107.29
+"Lucan, Dublin",One bed,1797.18
+"Malahide, Dublin",One bed,1825.82
+"Monkstown, Dublin",One bed,1496.04
+"Stillorgan, Dublin",One bed,2085.32
+"Swords, Dublin",One bed,1414.05
+"I.F.S.C., Dublin 1",One bed,1850.83
+"Parnell Street, Dublin 1",One bed,1712.67
+"Summerhill, Dublin 1",One bed,1432.9
+"Pearse Street, Dublin 2",One bed,1680.58
+"Townsend Street, Dublin 2",One bed,1917.32
+"Clonliffe, Dublin 3",One bed,1494.01
+"Clontarf, Dublin 3",One bed,1519.6
+"Drumcondra, Dublin 3",One bed,1313.31
+"East Wall, Dublin 3",One bed,1623.78
+"Fairview, Dublin 3",One bed,1471.72
+"Ballsbridge, Dublin 4",One bed,1774.78
+"Donnybrook, Dublin 4",One bed,1637.03
+"Merrion, Dublin 4",One bed,1867.02
+"Pembroke, Dublin 4",One bed,1745.5
+"Sandymount, Dublin 4",One bed,1796.83
+"Raheny, Dublin 5",One bed,1558.5
+"Harolds Cross, Dublin 6",One bed,1601.43
+"Milltown, Dublin 6",One bed,1848.6
+"Ranelagh, Dublin 6",One bed,1585.07
+"Rathgar, Dublin 6",One bed,1489.77
+"Rathmines, Dublin 6",One bed,1407.81
+"Terenure, Dublin 6W",One bed,1552.02
+"Cabra, Dublin 7",One bed,1277.95
+"North Circular Road, Dublin 7",One bed,1457.18
+"Smithfield, Dublin 7",One bed,1685.46
+"Christchurch, Dublin 8",One bed,1626.36
+"Cork Street, Dublin 8",One bed,1611.31
+"Inchicore, Dublin 8",One bed,1509.54
+"Islandbridge, Dublin 8",One bed,1821.74
+"Kilmainham, Dublin 8",One bed,1526.95
+"Portobello, Dublin 8",One bed,1531.51
+"Rialto, Dublin 8",One bed,1476.23
+"South Circular Road, Dublin 8",One bed,1473.83
+"Glasnevin, Dublin 9",One bed,1429.46
+"Santry, Dublin 9",One bed,1676.82
+"Whitehall, Dublin 9",One bed,1252.07
+"Finglas, Dublin 11",One bed,1574.59
+"Crumlin, Dublin 12",One bed,1447.82
+"Kimmage, Dublin 12",One bed,1456.45
+"Clongriffin, Dublin 13",One bed,1610.06
+"Churchtown, Dublin 14",One bed,2014.79
+"Ashtown, Dublin 15",One bed,1674.78
+"Castleknock, Dublin 15",One bed,1567.55
+"Royal Canal Park, Dublin 15",One bed,1588.01
+"Dundrum, Dublin 16",One bed,2042.05
+"Rathfarnham, Dublin 16",One bed,1563.98
+"Malahide Road, Dublin 17",One bed,1442.49
+"Leopardstown, Dublin 18",One bed,1835.65
+"Sandyford, Dublin 18",One bed,2034.6
+"Clondalkin, Dublin 22",One bed,1406.93
+"Citywest, Dublin 24",One bed,1783.13
+"Tallaght, Dublin 24",One bed,1407.27
+"Balbriggan, Dublin",Two bed,1672.82
+"Blackrock, Dublin",Two bed,2570.88
+"Booterstown, Dublin",Two bed,2309.31
+"Dalkey, Dublin",Two bed,2832.94
+"Donabate, Dublin",Two bed,1810.28
+"Dun Laoghaire, Dublin",Two bed,2270.7
+"Glenageary, Dublin",Two bed,2494.07
+"Howth, Dublin",Two bed,2486.69
+"Killiney, Dublin",Two bed,2508.69
+"Lucan, Dublin",Two bed,2159.69
+"Malahide, Dublin",Two bed,2166.47
+"Monkstown, Dublin",Two bed,2102.43
+"Portmarnock, Dublin",Two bed,2009.32
+"Rathcoole, Dublin",Two bed,1872.61
+"Rush, Dublin",Two bed,1551.19
+"Saggart, Dublin",Two bed,1863.18
+"Sandycove, Dublin",Two bed,2304.46
+"Shankill, Dublin",Two bed,1985.58
+"Skerries, Dublin",Two bed,1740.62
+"Stillorgan, Dublin",Two bed,2440.1
+"Swords, Dublin",Two bed,1810.39
+"I.F.S.C., Dublin 1",Two bed,2294.86
+"Parnell Street, Dublin 1",Two bed,2078.44
+"Spencer Dock, Dublin 1",Two bed,2413.4
+"Summerhill, Dublin 1",Two bed,2118.82
+"Pearse Street, Dublin 2",Two bed,2215.23
+"Townsend Street, Dublin 2",Two bed,2167.72
+"Clontarf, Dublin 3",Two bed,2115.54
+"Drumcondra, Dublin 3",Two bed,2019.53
+"East Wall, Dublin 3",Two bed,2091.01
+"Fairview, Dublin 3",Two bed,2157.22
+"Ballsbridge, Dublin 4",Two bed,2676.9
+"Donnybrook, Dublin 4",Two bed,2433.88
+"Irishtown, Dublin 4",Two bed,2199.15
+"Merrion, Dublin 4",Two bed,2514.6
+"Pembroke, Dublin 4",Two bed,2664.79
+"Ringsend, Dublin 4",Two bed,2196.98
+"Sandymount, Dublin 4",Two bed,2335.36
+"Raheny, Dublin 5",Two bed,2013.07
+"Harolds Cross, Dublin 6",Two bed,2247.11
+"Milltown, Dublin 6",Two bed,2369.95
+"Ranelagh, Dublin 6",Two bed,2288.28
+"Rathgar, Dublin 6",Two bed,2129.64
+"Rathmines, Dublin 6",Two bed,2023.06
+"Terenure, Dublin 6W",Two bed,2066.99
+"Cabra, Dublin 7",Two bed,1928.72
+"North Circular Road, Dublin 7",Two bed,2221.52
+"Smithfield, Dublin 7",Two bed,2257.35
+"Stoneybatter, Dublin 7",Two bed,1943.56
+"Cork Street, Dublin 8",Two bed,1992.28
+"Inchicore, Dublin 8",Two bed,1881.63
+"Islandbridge, Dublin 8",Two bed,2139.92
+"Kilmainham, Dublin 8",Two bed,2031.98
+"Rialto, Dublin 8",Two bed,1899.44
+"South Circular Road, Dublin 8",Two bed,2076.26
+"Beaumont, Dublin 9",Two bed,2068.97
+"Glasnevin, Dublin 9",Two bed,1948.52
+"Santry, Dublin 9",Two bed,2068.82
+"Finglas, Dublin 11",Two bed,1934.56
+"Crumlin, Dublin 12",Two bed,1959.04
+"Drimnagh, Dublin 12",Two bed,1977.75
+"Kimmage, Dublin 12",Two bed,1977.55
+"Clongriffin, Dublin 13",Two bed,1989.51
+"Sutton, Dublin 13",Two bed,2048.92
+"Churchtown, Dublin 14",Two bed,2567.85
+"Clonskeagh, Dublin 14",Two bed,2079.02
+"Ashtown, Dublin 15",Two bed,2005.78
+"Blanchardstown, Dublin 15",Two bed,1847.73
+"Castleknock, Dublin 15",Two bed,2026.1
+"Clonee, Dublin 15",Two bed,1736.23
+"Clonsilla, Dublin 15",Two bed,1878.88
+"Ongar, Dublin 15",Two bed,1671.93
+"Porterstown, Dublin 15",Two bed,1768.32
+"Royal Canal Park, Dublin 15",Two bed,2165.61
+"Ballinteer, Dublin 16",Two bed,2091.15
+"Dundrum, Dublin 16",Two bed,2338.35
+"Rathfarnham, Dublin 16",Two bed,1996.06
+"Malahide Road, Dublin 17",Two bed,1921.72
+"Cabinteely, Dublin 18",Two bed,2087.52
+"Carrickmines, Dublin 18",Two bed,2162.49
+"Leopardstown, Dublin 18",Two bed,2136.78
+"Sandyford, Dublin 18",Two bed,2390.84
+"Stepaside, Dublin 18",Two bed,1969.99
+"Chapelizod, Dublin 20",Two bed,1871.44
+"Clondalkin, Dublin 22",Two bed,1777.34
+"Ballycullen, Dublin 24",Two bed,1848.37
+"Citywest, Dublin 24",Two bed,2142.09
+"Tallaght, Dublin 24",Two bed,1790.46
+"Balbriggan, Dublin",Three bed,1909.96
+"Blackrock, Dublin",Three bed,3091.26
+"Donabate, Dublin",Three bed,2184.53
+"Dun Laoghaire, Dublin",Three bed,2926.98
+"Howth, Dublin",Three bed,2749.34
+"Killiney, Dublin",Three bed,3043.87
+"Lucan, Dublin",Three bed,2322.06
+"Lusk, Dublin",Three bed,2158.36
+"Malahide, Dublin",Three bed,2609.2
+"Portmarnock, Dublin",Three bed,2670.5
+"Saggart, Dublin",Three bed,2315.14
+"Skerries, Dublin",Three bed,2186.9
+"Stillorgan, Dublin",Three bed,2829.83
+"Swords, Dublin",Three bed,2238.84
+"Clontarf, Dublin 3",Three bed,2794.59
+"Drumcondra, Dublin 3",Three bed,2378.17
+"Ballsbridge, Dublin 4",Three bed,3805.76
+"Donnybrook, Dublin 4",Three bed,3356.36
+"Sandymount, Dublin 4",Three bed,3519.28
+"Artane, Dublin 5",Three bed,2442.54
+"Raheny, Dublin 5",Three bed,2479.58
+"Harolds Cross, Dublin 6",Three bed,2611.89
+"Milltown, Dublin 6",Three bed,2885.24
+"Ranelagh, Dublin 6",Three bed,3286.61
+"Rathgar, Dublin 6",Three bed,2861.8
+"Rathmines, Dublin 6",Three bed,2667.34
+"Terenure, Dublin 6W",Three bed,2551.98
+"Cabra, Dublin 7",Three bed,2232.03
+"Inchicore, Dublin 8",Three bed,2420.2
+"Islandbridge, Dublin 8",Three bed,2796.67
+"Beaumont, Dublin 9",Three bed,2460.23
+"Glasnevin, Dublin 9",Three bed,2388.91
+"Santry, Dublin 9",Three bed,2281.8
+"Finglas, Dublin 11",Three bed,2105.41
+"Crumlin, Dublin 12",Three bed,2377.0
+"Drimnagh, Dublin 12",Three bed,2230.64
+"Clongriffin, Dublin 13",Three bed,2384.76
+"Sutton, Dublin 13",Three bed,2503.53
+"Churchtown, Dublin 14",Three bed,2725.84
+"Clonskeagh, Dublin 14",Three bed,2602.08
+"Blanchardstown, Dublin 15",Three bed,2081.89
+"Castleknock, Dublin 15",Three bed,2310.33
+"Clonsilla, Dublin 15",Three bed,2058.75
+"Mulhuddart, Dublin 15",Three bed,1921.19
+"Ballinteer, Dublin 16",Three bed,2346.73
+"Dundrum, Dublin 16",Three bed,2933.57
+"Rathfarnham, Dublin 16",Three bed,2377.56
+"Leopardstown, Dublin 18",Three bed,2658.63
+"Sandyford, Dublin 18",Three bed,2728.15
+"Palmerstown, Dublin 20",Three bed,2087.97
+"Clondalkin, Dublin 22",Three bed,2009.37
+"Citywest, Dublin 24",Three bed,2464.92
+"Firhouse, Dublin 24",Three bed,2236.81
+"Tallaght, Dublin 24",Three bed,2054.92
+"Balbriggan, Dublin",1 to 2 bed,1569.35
+"Blackrock, Dublin",1 to 2 bed,2411.72
+"Booterstown, Dublin",1 to 2 bed,2202.96
+"Dalkey, Dublin",1 to 2 bed,2596.44
+"Donabate, Dublin",1 to 2 bed,1638.15
+"Dun Laoghaire, Dublin",1 to 2 bed,2064.54
+"Glenageary, Dublin",1 to 2 bed,2424.16
+"Howth, Dublin",1 to 2 bed,2307.56
+"Killiney, Dublin",1 to 2 bed,2382.63
+"Lucan, Dublin",1 to 2 bed,2028.56
+"Lusk, Dublin",1 to 2 bed,1713.46
+"Malahide, Dublin",1 to 2 bed,2073.67
+"Monkstown, Dublin",1 to 2 bed,1901.56
+"Portmarnock, Dublin",1 to 2 bed,1939.01
+"Rathcoole, Dublin",1 to 2 bed,1699.43
+"Rush, Dublin",1 to 2 bed,1470.57
+"Saggart, Dublin",1 to 2 bed,1794.04
+"Sandycove, Dublin",1 to 2 bed,2039.94
+"Shankill, Dublin",1 to 2 bed,1772.2
+"Skerries, Dublin",1 to 2 bed,1708.83
+"Stillorgan, Dublin",1 to 2 bed,2285.54
+"Swords, Dublin",1 to 2 bed,1735.82
+"I.F.S.C., Dublin 1",1 to 2 bed,2098.59
+"Parnell Street, Dublin 1",1 to 2 bed,1876.8
+"Spencer Dock, Dublin 1",1 to 2 bed,2334.41
+"Summerhill, Dublin 1",1 to 2 bed,1707.27
+"Charlemont Street, Dublin 2",1 to 2 bed,2118.72
+"Pearse Street, Dublin 2",1 to 2 bed,1935.17
+"Tara Street, Dublin 2",1 to 2 bed,2805.09
+"Temple Bar, Dublin 2",1 to 2 bed,2085.92
+"Townsend Street, Dublin 2",1 to 2 bed,2051.87
+"Clonliffe, Dublin 3",1 to 2 bed,1568.26
+"Clontarf, Dublin 3",1 to 2 bed,1858.59
+"Drumcondra, Dublin 3",1 to 2 bed,1593.1
+"East Wall, Dublin 3",1 to 2 bed,1972.51
+"Fairview, Dublin 3",1 to 2 bed,1663.66
+"North Strand, Dublin 3",1 to 2 bed,1683.91
+"Ballsbridge, Dublin 4",1 to 2 bed,2222.65
+"Donnybrook, Dublin 4",1 to 2 bed,2144.95
+"Irishtown, Dublin 4",1 to 2 bed,2076.09
+"Merrion, Dublin 4",1 to 2 bed,2177.59
+"Pembroke, Dublin 4",1 to 2 bed,2376.94
+"Ringsend, Dublin 4",1 to 2 bed,2135.16
+"Sandymount, Dublin 4",1 to 2 bed,2170.13
+"Artane, Dublin 5",1 to 2 bed,1744.79
+"Raheny, Dublin 5",1 to 2 bed,1832.81
+"Harolds Cross, Dublin 6",1 to 2 bed,1933.16
+"Milltown, Dublin 6",1 to 2 bed,2179.16
+"Ranelagh, Dublin 6",1 to 2 bed,1783.61
+"Rathgar, Dublin 6",1 to 2 bed,1634.89
+"Rathmines, Dublin 6",1 to 2 bed,1524.52
+"Terenure, Dublin 6W",1 to 2 bed,1787.87
+"Arbour Hill, Dublin 7",1 to 2 bed,2033.13
+"Cabra, Dublin 7",1 to 2 bed,1422.86
+"North Circular Road, Dublin 7",1 to 2 bed,1760.03
+"Smithfield, Dublin 7",1 to 2 bed,2030.01
+"Stoneybatter, Dublin 7",1 to 2 bed,1832.2
+"Christchurch, Dublin 8",1 to 2 bed,1753.82
+"Cork Street, Dublin 8",1 to 2 bed,1791.33
+"Inchicore, Dublin 8",1 to 2 bed,1763.65
+"Islandbridge, Dublin 8",1 to 2 bed,1994.52
+"Kilmainham, Dublin 8",1 to 2 bed,1825.7
+"Portobello, Dublin 8",1 to 2 bed,1833.93
+"Rialto, Dublin 8",1 to 2 bed,1681.26
+"South Circular Road, Dublin 8",1 to 2 bed,1693.68
+"Ballymun, Dublin 9",1 to 2 bed,1734.92
+"Beaumont, Dublin 9",1 to 2 bed,1900.1
+"Glasnevin, Dublin 9",1 to 2 bed,1643.19
+"Santry, Dublin 9",1 to 2 bed,1955.63
+"Whitehall, Dublin 9",1 to 2 bed,1588.76
+"Ballyfermot, Dublin 10",1 to 2 bed,1812.66
+"Cherry Orchard, Dublin 10",1 to 2 bed,1657.68
+"Finglas, Dublin 11",1 to 2 bed,1820.71
+"Crumlin, Dublin 12",1 to 2 bed,1785.59
+"Drimnagh, Dublin 12",1 to 2 bed,1896.36
+"Kimmage, Dublin 12",1 to 2 bed,1727.63
+"Baldoyle, Dublin 13",1 to 2 bed,1812.87
+"Balgriffin, Dublin 13",1 to 2 bed,1612.8
+"Clongriffin, Dublin 13",1 to 2 bed,1843.97
+"Sutton, Dublin 13",1 to 2 bed,1996.5
+"Churchtown, Dublin 14",1 to 2 bed,2412.45
+"Clonskeagh, Dublin 14",1 to 2 bed,1962.35
+"Ashtown, Dublin 15",1 to 2 bed,1880.35
+"Blanchardstown, Dublin 15",1 to 2 bed,1822.69
+"Castleknock, Dublin 15",1 to 2 bed,1967.11
+"Clonee, Dublin 15",1 to 2 bed,1728.61
+"Clonsilla, Dublin 15",1 to 2 bed,1756.93
+"Mulhuddart, Dublin 15",1 to 2 bed,1677.44
+"Ongar, Dublin 15",1 to 2 bed,1611.2
+"Porterstown, Dublin 15",1 to 2 bed,1766.3
+"Royal Canal Park, Dublin 15",1 to 2 bed,1923.39
+"Ballinteer, Dublin 16",1 to 2 bed,2084.75
+"Dundrum, Dublin 16",1 to 2 bed,2227.28
+"Rathfarnham, Dublin 16",1 to 2 bed,1881.43
+"Malahide Road, Dublin 17",1 to 2 bed,1766.18
+"Cabinteely, Dublin 18",1 to 2 bed,2040.64
+"Carrickmines, Dublin 18",1 to 2 bed,2031.5
+"Leopardstown, Dublin 18",1 to 2 bed,2049.58
+"Sandyford, Dublin 18",1 to 2 bed,2252.72
+"Stepaside, Dublin 18",1 to 2 bed,1902.09
+"Chapelizod, Dublin 20",1 to 2 bed,1743.48
+"Clondalkin, Dublin 22",1 to 2 bed,1684.38
+"Ballycullen, Dublin 24",1 to 2 bed,1830.88
+"Citywest, Dublin 24",1 to 2 bed,2043.12
+"Tallaght, Dublin 24",1 to 2 bed,1655.85
+"Balbriggan, Dublin",1 to 3 bed,1668.62
+"Blackrock, Dublin",1 to 3 bed,2512.76
+"Booterstown, Dublin",1 to 3 bed,2418.78
+"Dalkey, Dublin",1 to 3 bed,2672.98
+"Donabate, Dublin",1 to 3 bed,1801.55
+"Dun Laoghaire, Dublin",1 to 3 bed,2156.86
+"Glenageary, Dublin",1 to 3 bed,2512.33
+"Howth, Dublin",1 to 3 bed,2350.22
+"Killiney, Dublin",1 to 3 bed,2543.81
+"Kinsealy, Dublin",1 to 3 bed,2163.08
+"Lucan, Dublin",1 to 3 bed,2118.93
+"Lusk, Dublin",1 to 3 bed,1923.2
+"Malahide, Dublin",1 to 3 bed,2225.4
+"Monkstown, Dublin",1 to 3 bed,2011.94
+"Portmarnock, Dublin",1 to 3 bed,2140.8
+"Rathcoole, Dublin",1 to 3 bed,1758.13
+"Rush, Dublin",1 to 3 bed,1739.7
+"Saggart, Dublin",1 to 3 bed,1955.76
+"Sandycove, Dublin",1 to 3 bed,2339.97
+"Shankill, Dublin",1 to 3 bed,1950.68
+"Skerries, Dublin",1 to 3 bed,1917.1
+"Stillorgan, Dublin",1 to 3 bed,2335.26
+"Swords, Dublin",1 to 3 bed,1903.49
+"I.F.S.C., Dublin 1",1 to 3 bed,2136.26
+"Parnell Street, Dublin 1",1 to 3 bed,1959.6
+"Spencer Dock, Dublin 1",1 to 3 bed,2375.19
+"Summerhill, Dublin 1",1 to 3 bed,1789.98
+"Charlemont Street, Dublin 2",1 to 3 bed,2226.44
+"Pearse Street, Dublin 2",1 to 3 bed,1959.33
+"Tara Street, Dublin 2",1 to 3 bed,2805.09
+"Temple Bar, Dublin 2",1 to 3 bed,2164.85
+"Townsend Street, Dublin 2",1 to 3 bed,2075.89
+"Clonliffe, Dublin 3",1 to 3 bed,1614.54
+"Clontarf, Dublin 3",1 to 3 bed,2006.06
+"Drumcondra, Dublin 3",1 to 3 bed,1733.18
+"East Wall, Dublin 3",1 to 3 bed,2038.52
+"Fairview, Dublin 3",1 to 3 bed,1779.79
+"North Strand, Dublin 3",1 to 3 bed,1765.82
+"Ballsbridge, Dublin 4",1 to 3 bed,2399.65
+"Donnybrook, Dublin 4",1 to 3 bed,2294.86
+"Irishtown, Dublin 4",1 to 3 bed,2167.26
+"Merrion, Dublin 4",1 to 3 bed,2294.04
+"Pembroke, Dublin 4",1 to 3 bed,2526.95
+"Ringsend, Dublin 4",1 to 3 bed,2260.6
+"Sandymount, Dublin 4",1 to 3 bed,2419.97
+"Artane, Dublin 5",1 to 3 bed,2117.56
+"Killester, Dublin 5",1 to 3 bed,2347.34
+"Raheny, Dublin 5",1 to 3 bed,2069.61
+"Harolds Cross, Dublin 6",1 to 3 bed,2108.61
+"Milltown, Dublin 6",1 to 3 bed,2277.44
+"Ranelagh, Dublin 6",1 to 3 bed,1955.75
+"Rathgar, Dublin 6",1 to 3 bed,1704.49
+"Rathmines, Dublin 6",1 to 3 bed,1577.44
+"Templeogue, Dublin 6W",1 to 3 bed,2181.3
+"Terenure, Dublin 6W",1 to 3 bed,1947.8
+"Arbour Hill, Dublin 7",1 to 3 bed,2117.59
+"Cabra, Dublin 7",1 to 3 bed,1510.5
+"North Circular Road, Dublin 7",1 to 3 bed,1816.38
+"Smithfield, Dublin 7",1 to 3 bed,2099.92
+"Stoneybatter, Dublin 7",1 to 3 bed,1868.0
+"Christchurch, Dublin 8",1 to 3 bed,1753.82
+"Cork Street, Dublin 8",1 to 3 bed,1859.92
+"Inchicore, Dublin 8",1 to 3 bed,1937.36
+"Islandbridge, Dublin 8",1 to 3 bed,2083.42
+"Kilmainham, Dublin 8",1 to 3 bed,1879.68
+"Portobello, Dublin 8",1 to 3 bed,1833.93
+"Rialto, Dublin 8",1 to 3 bed,1782.66
+"South Circular Road, Dublin 8",1 to 3 bed,1797.37
+"Ballymun, Dublin 9",1 to 3 bed,1756.79
+"Beaumont, Dublin 9",1 to 3 bed,2115.53
+"Glasnevin, Dublin 9",1 to 3 bed,1812.67
+"Santry, Dublin 9",1 to 3 bed,2024.46
+"Whitehall, Dublin 9",1 to 3 bed,1841.23
+"Ballyfermot, Dublin 10",1 to 3 bed,1873.4
+"Cherry Orchard, Dublin 10",1 to 3 bed,1676.21
+"Finglas, Dublin 11",1 to 3 bed,1884.83
+"Crumlin, Dublin 12",1 to 3 bed,1960.41
+"Drimnagh, Dublin 12",1 to 3 bed,2028.81
+"Kimmage, Dublin 12",1 to 3 bed,1812.76
+"Walkinstown, Dublin 12",1 to 3 bed,2058.65
+"Baldoyle, Dublin 13",1 to 3 bed,1970.32
+"Balgriffin, Dublin 13",1 to 3 bed,1822.51
+"Clongriffin, Dublin 13",1 to 3 bed,1946.12
+"Sutton, Dublin 13",1 to 3 bed,2202.05
+"Churchtown, Dublin 14",1 to 3 bed,2485.84
+"Clonskeagh, Dublin 14",1 to 3 bed,2175.6
+"Goatstown, Dublin 14",1 to 3 bed,2699.78
+"Ashtown, Dublin 15",1 to 3 bed,1984.65
+"Blanchardstown, Dublin 15",1 to 3 bed,1888.11
+"Castleknock, Dublin 15",1 to 3 bed,2075.34
+"Clonee, Dublin 15",1 to 3 bed,1746.57
+"Clonsilla, Dublin 15",1 to 3 bed,1891.28
+"Mulhuddart, Dublin 15",1 to 3 bed,1806.49
+"Ongar, Dublin 15",1 to 3 bed,1813.27
+"Porterstown, Dublin 15",1 to 3 bed,1812.76
+"Royal Canal Park, Dublin 15",1 to 3 bed,1966.61
+"Ballinteer, Dublin 16",1 to 3 bed,2188.16
+"Dundrum, Dublin 16",1 to 3 bed,2302.7
+"Knocklyon, Dublin 16",1 to 3 bed,2129.79
+"Rathfarnham, Dublin 16",1 to 3 bed,2036.36
+"Malahide Road, Dublin 17",1 to 3 bed,1818.83
+"Cabinteely, Dublin 18",1 to 3 bed,2197.67
+"Carrickmines, Dublin 18",1 to 3 bed,2103.8
+"Foxrock, Dublin 18",1 to 3 bed,2785.17
+"Leopardstown, Dublin 18",1 to 3 bed,2158.56
+"Sandyford, Dublin 18",1 to 3 bed,2292.18
+"Stepaside, Dublin 18",1 to 3 bed,1980.08
+"Chapelizod, Dublin 20",1 to 3 bed,1859.66
+"Palmerstown, Dublin 20",1 to 3 bed,1970.84
+"Clondalkin, Dublin 22",1 to 3 bed,1811.78
+"Ballycullen, Dublin 24",1 to 3 bed,1914.17
+"Citywest, Dublin 24",1 to 3 bed,2115.06
+"Firhouse, Dublin 24",1 to 3 bed,2048.74
+"Tallaght, Dublin 24",1 to 3 bed,1787.83
+"Blackrock, Dublin",Four plus bed,3843.17
+"Dun Laoghaire, Dublin",Four plus bed,3823.36
+"Lucan, Dublin",Four plus bed,2677.12
+"Malahide, Dublin",Four plus bed,3634.83
+"Portmarnock, Dublin",Four plus bed,3260.58
+"Stillorgan, Dublin",Four plus bed,3571.43
+"Swords, Dublin",Four plus bed,2508.61
+"Drumcondra, Dublin 3",Four plus bed,3013.59
+"Ballsbridge, Dublin 4",Four plus bed,5280.02
+"Donnybrook, Dublin 4",Four plus bed,5248.97
+"Sandymount, Dublin 4",Four plus bed,4882.13
+"Ranelagh, Dublin 6",Four plus bed,4803.93
+"Rathmines, Dublin 6",Four plus bed,4253.67
+"Templeogue, Dublin 6W",Four plus bed,2998.29
+"Terenure, Dublin 6W",Four plus bed,3443.59
+"Glasnevin, Dublin 9",Four plus bed,3024.7
+"Santry, Dublin 9",Four plus bed,3114.11
+"Finglas, Dublin 11",Four plus bed,2536.42
+"Clonskeagh, Dublin 14",Four plus bed,4053.25
+"Castleknock, Dublin 15",Four plus bed,2887.33
+"Clonsilla, Dublin 15",Four plus bed,2595.84
+"Dundrum, Dublin 16",Four plus bed,3305.45
+"Rathfarnham, Dublin 16",Four plus bed,3002.29
+"Foxrock, Dublin 18",Four plus bed,4111.66

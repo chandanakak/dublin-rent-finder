@@ -14,3 +14,4 @@ venv/
 
 # Raw data files (too big for GitHub, download from data.cso.ie)
 data/*.csv
+!data/dublin_rents_2025.csv
