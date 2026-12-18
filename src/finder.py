@@ -40,4 +40,4 @@ if __name__ == "__main__":
     else:
         for _, row in areas.iterrows():
             print(f"  {row['Location']:<35} €{row['Rent']:,.0f}")
-        print(f"\n{len(areas)} areas found.")
+        print(f"\n{len(areas)} {'area' if len(areas) == 1 else 'areas'} found.")
